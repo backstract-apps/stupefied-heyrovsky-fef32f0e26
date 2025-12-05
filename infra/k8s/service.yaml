@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: stupefied-heyrovsky-fef32f0e26-srv
+spec:
+  selector:
+    app: stupefied-heyrovsky-fef32f0e26
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
